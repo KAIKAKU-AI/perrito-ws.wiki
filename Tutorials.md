@@ -29,6 +29,8 @@ Navigate to the **Servers** page to get started. You will be greeted with the **
 
 *Server URL preview* - A live display of your WebSocket server's URI. Note that this URI will only become active when the server is created.
 
+#### Understanding the server info page
+
 Once you have created your new server, it should appear on the sidebar on the left. Clicking on the server will take you to the server information page. Here you can see useful information such as the URL, host, port, and number of connected clients. The icons on top right provide the following functionality
 - Restarting the server (Will close down the server and re-open it)
 - Copy the URI of the server to your clipboard
@@ -41,6 +43,7 @@ Assuming you have created a server, navigate to the **Dashboard** page and selec
 
 After connecting to your server with a WebSocket client, it should appear in the sidebar with a name similar to *Client_1*. Clicking on your newly connected client will let you interact with it.
 
+#### Understanding the client info page
 The client information page shows you the client's name, the path that it has connected to, and the client's message history. From this page, you can send close frames to your WebSocket client with the **Disconnect** button in the top right.
 
 You also have the ability to send plain-text messages to your client using the **Send message** text input and **Send** button. After sending a message, you should see some text saying "Message sent" appear along with the message in the **Message history**. For more information on the **Apply message preset** dropdown menu, please see the **5. Advanced: Message presets** tutorial.
