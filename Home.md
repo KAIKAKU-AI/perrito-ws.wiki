@@ -20,7 +20,6 @@ This wiki is designed to provide you with all the information you need to use Pe
 - [**Quick Start Guide**](Quick-Start-Guide): Get up and running with your first WebSocket server in seconds.
 - [**Installation**](Installation): Detailed instructions on how to install Perrito on various platforms.
 - [**Tutorials**](Tutorials): Step-by-step guides to help you become proficient with Perrito.
-- [**Configuration Options**](Configuration-Options): Learn how to customize Perrito to fit your needs.
 - [**FAQs**](FAQs): Answers to common questions about Perrito.
 - [**Troubleshooting**](Troubleshooting): Solutions to common issues you might encounter.
 - [**Contributing**](Contributing): Find out how you can contribute to the Perrito project.
