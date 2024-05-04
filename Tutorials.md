@@ -4,16 +4,16 @@ Welcome to the Tutorials page for Perrito! This section provides a series of ste
 
 Here is a list of tutorials currently available. Each tutorial focuses on practical applications and real-world usage scenarios to help you integrate Perrito into your development and testing workflows efficiently.
 
-- **Creating a server**: Learn the basics of setting up and running your first WebSocket server.
-- **Handling clients**: Learn the basics of how to interact with connected clients.
-- **Exploring the settings page**: A walkthrough of the general settings in Perrito.
-- **Advanced: Mastering keyboard shortcuts**: Navigate through Perrito with ease using shortcuts.
-- **Advanced: Message presets**: Find out how Perrito's message presets functionality can streamline your workflow.
+- **1. Creating a server**: Learn the basics of setting up and running your first WebSocket server.
+- **2. Handling clients**: Learn the basics of how to interact with connected clients.
+- **3. Exploring the settings page**: A walkthrough of the general settings in Perrito.
+- **4. Advanced: Mastering keyboard shortcuts**: Navigate through Perrito with ease using shortcuts.
+- **5. Advanced: Message presets**: Find out how Perrito's message presets functionality can streamline your workflow.
 
 
 ## Tutorials
 
-### Creating a server
+### 1. Creating a server
 The most fundamental feature of Perrito is having the ability to spin up WebSocket server instances with a few clicks. This tutorial provides a step-by-step guide explaining how to set-up, customize, and navigate your WebSocket servers.
 
 Navigate to the **Servers** page to get started. You will be greeted with the **Create a WebSocket server** section.
