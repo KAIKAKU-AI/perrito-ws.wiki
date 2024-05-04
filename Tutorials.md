@@ -100,6 +100,29 @@ Navigating to the **Settings > Keyboard** (<kbd>CTRL + 3</kbd> then <kbd>ALT + 3
 
 Once you click edit, Perrito will listen out for the next keystroke(s) you press and set the keystroke(s) for the command in question.
 
+### 5. Advanced: Message presets
+Message presets are one of the most requested features we received from developers at KAIKAKU. During development we found that we wanted to send pre-defined message schemas to our clients without needing to copy-paste every time. For this reason - we introduced Message Presets.
+
+By default, there are no message presets included with Perrito, but they can easily be created in the Settings.
+
+#### Creating a message preset
+
+1. Navigate to **Settings > Presets**
+2. Choose a *Preset name* - This is a name that you can use to distinguish between your message presets. (e.g `My preset 1` or `Default JSON Schema`)
+3. Write out your preset content in the text box
+4. Click **Save** to save your preset
+
+#### Editing a message preset
+
+1. Navigate to **Settings > Presets**
+2. Under the **Choose a message preset** dropdown, select your preset name.
+3. From here you can edit the preset name, content, or delete the preset.
+
+#### Using a message preset
+
+1. Navigate to a connected client in the **Dashboard**
+2. Click on the **Apply message preset** dropdown
+3. Select your newly created message preset. As soon as you click the preset, it will replace the content in your **Send message** text input.
 
 ## Feedback
 
