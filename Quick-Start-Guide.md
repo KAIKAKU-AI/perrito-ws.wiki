@@ -1,5 +1,3 @@
-# Quick Start Guide
-
 Welcome to the Quick Start Guide for Perrito! Follow these steps to quickly set up your first WebSocket server and start testing your WebSocket clients.
 
 ## Prerequisites
