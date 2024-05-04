@@ -1,0 +1,43 @@
+# Tutorials
+
+Welcome to the Tutorials page for Perrito! This section provides a series of step-by-step guides to help you master Perrito and its features. Whether you're a beginner looking to get started or an experienced user seeking to explore advanced functionalities, our tutorials are designed to enhance your skills and knowledge.
+
+## Tutorials overview
+
+Here is a list of tutorials currently available. Each tutorial focuses on practical applications and real-world usage scenarios to help you integrate Perrito into your development and testing workflows efficiently.
+
+- **Creating a server**: Learn the basics of setting up and running your first WebSocket server.
+- **Handling clients**: Learn the basics of how to interact with connected clients.
+- **Exploring the settings page**: A walkthrough of the general settings in Perrito.
+- **Advanced: Mastering keyboard shortcuts**: Navigate through Perrito with ease using shortcuts.
+- **Advanced: Message presets**: Find out how Perrito's message presets functionality can streamline your workflow.
+
+
+## Tutorials
+
+### Creating a server
+The most fundamental feature of Perrito is having the ability to spin up WebSocket server instances with a few clicks. This tutorial provides a step-by-step guide explaining how to set-up, customize, and navigate your WebSocket servers.
+
+Navigate to the **Servers** page to get started. You will be greeted with the **Create a WebSocket server** section.
+
+#### Understanding the **Create A WebSocket Server** page
+*Server name* - This setting lets you customize the name of your WebSocket server. Servers can have any alpha-numerical name. The server name is purely used for you to identify the server from the dropdown list on the Dashboard.
+
+*Server ID* - The server ID is dynamically created based on the server name provided. This ID is used by Perrito to distinguish between servers and must therefore be unique.
+
+*Server host* - The host / IP address for the server to run on. If you are developing for clients on your local machine, the IP address range of (127.0.0.1 - 127.255.255.254) should be fine. If you are developing for clients on the same network use your computer's private IPv4 Address (typically starting with 192.168.x.x).
+
+*Server port* - The port for the server to run on. WebSocket servers typically run on port `80`, however, for development it is usually recommended to use less commonly used ports in the range of 1024 - 65535. For the lowest risk of a clashing port, the range 49152 - 65535 is recommended as these ports are generally used for private and temporary purposes like development environments.
+
+*Server URL preview* - A live display of your WebSocket server's URI. Note that this URI will only become active when the server is created.
+
+Once you have created your new server, it should appear on the sidebar on the left. Clicking on the server will take you to the server information page. Here you can see useful information such as the URL, host, port, and number of connected clients. The icons on top right provide the following functionality
+- Restarting the server (Will close down the server and re-open it)
+- Copy the URI of the server to your clipboard
+- Edit the server
+
+You can quickly navigate to the clients section of the dashboard with the **Jump to clients** button, and you can also delete the server with the **Delete** button.
+
+## Feedback
+
+Your feedback is valuable to us! If you have suggestions for additional tutorials or improvements to current ones, please let us know by opening an issue on our GitHub repository. Your input helps us improve and expand our documentation to better meet your needs.
