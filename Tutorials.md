@@ -55,11 +55,30 @@ The settings page lets you tailor Perrito to your liking. From server defaults t
 
 #### General settings
 *Run Perrito on startup* - switch - Toggle whether or not Perrito will launch when you log into your operating system account.
+
 *Change language* - dropdown - Select different languages for Perrito (W.I.P)
+
 *Random server names* - switch - Toggle randomly generated server names on or off
+
 *Default server name* - text - This option is only enabled if *Random server names* is turn **off**. When navigating to the **Create a WebSocket server** page, your default server name will be applied instead of a randomly generated name.
+
 *Default server host* - text - Sets the default server host on the **Create a WebSocket server** page
+
 *Default server port* - text - Sets the default server porton the **Create a WebSocket server** page
+
+#### Appearance settings
+*Set your default theme* - options - Lets you select from a Light, Dark, or System-synced theme for Perrito.
+
+*Show stack trace on error* - switch - Displays in-depth error messages when Perrito runs into a problem.
+
+#### Keyboard settings
+**See the 4. Advanced: Mastering keyboard shortcuts tutorial for more information**
+
+#### Presets settings
+**See the 5. Advanced: Message presets tutorial for more information**
+
+#### About settings
+**This page includes system and version information that may be useful when debugging and developing Perrito**
 
 ## Feedback
 
