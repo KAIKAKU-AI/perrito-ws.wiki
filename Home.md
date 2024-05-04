@@ -22,7 +22,6 @@ This wiki is designed to provide you with all the information you need to use Pe
 - [**Tutorials**](Tutorials): Step-by-step guides to help you become proficient with Perrito.
 - [**FAQs**](FAQs): Answers to common questions about Perrito.
 - [**Troubleshooting**](Troubleshooting): Solutions to common issues you might encounter.
-- [**Contributing**](Contributing): Find out how you can contribute to the Perrito project.
 
 ## Getting Started
 
@@ -30,6 +29,6 @@ Ready to dive in? Check out our [**Quick Start Guide**](Quick-Start-Guide) to cr
 
 ## Contributing
 
-Perrito is an open-source project, and contributions are welcome! If you're interested in improving Perrito, visit our [**Contributing**](Contributing) page to learn how you can get involved.
+Perrito is an open-source project, and contributions are welcome! If you're interested in improving Perrito, please see the CONTRIBUTING.md file in the main project repository.
 
 Thank you for choosing Perrito for your WebSocket server needs. We hope you find this tool helpful in your development projects!
