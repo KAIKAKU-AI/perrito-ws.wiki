@@ -1,5 +1,3 @@
-# Tutorials
-
 Welcome to the Tutorials page for Perrito! This section provides a series of step-by-step guides to help you master Perrito and its features. Whether you're a beginner looking to get started or an experienced user seeking to explore advanced functionalities, our tutorials are designed to enhance your skills and knowledge.
 
 ## Tutorials overview
