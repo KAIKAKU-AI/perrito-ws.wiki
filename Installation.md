@@ -1,7 +1,3 @@
-# Installation Guide
-
-Welcome to the Installation Guide for Perrito! This page provides detailed instructions on how to download and install Perrito on Windows and macOS.
-
 ## Downloading Perrito
 
 1. **Visit the GitHub Releases Page**
