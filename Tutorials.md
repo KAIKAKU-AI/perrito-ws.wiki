@@ -50,6 +50,17 @@ You also have the ability to send plain-text messages to your client using the *
 
 The arrows on the left of the message history panel indicate whether a message is incoming or outgoing. Outgoing messages have an arrow pointing **up** while incoming messages have an arrow point **down**.
 
+### 3. Exploring the settings page
+The settings page lets you tailor Perrito to your liking. From server defaults to color themes - Perrito's customization options are all available for you to mess around with on this page.
+
+#### General settings
+*Run Perrito on startup* - switch - Toggle whether or not Perrito will launch when you log into your operating system account.
+*Change language* - dropdown - Select different languages for Perrito (W.I.P)
+*Random server names* - switch - Toggle randomly generated server names on or off
+*Default server name* - text - This option is only enabled if *Random server names* is turn **off**. When navigating to the **Create a WebSocket server** page, your default server name will be applied instead of a randomly generated name.
+*Default server host* - text - Sets the default server host on the **Create a WebSocket server** page
+*Default server port* - text - Sets the default server porton the **Create a WebSocket server** page
+
 ## Feedback
 
 Your feedback is valuable to us! If you have suggestions for additional tutorials or improvements to current ones, please let us know by opening an issue on our GitHub repository. Your input helps us improve and expand our documentation to better meet your needs.
