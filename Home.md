@@ -11,7 +11,7 @@ Perrito offers a range of features to enhance your development workflow:
 - **Multiple Server Instances**: Run several servers at once, each on its own port and IP.
 - **User-friendly GUI**: A graphical interface that makes it easy to manage your WebSocket servers.
 - **Real-time Interaction**: Test and interact with your WebSocket clients in real time.
-- **Cross-platform Compatibility**: Works seamlessly on Windows, macOS, and Linux.
+- **Cross-platform Compatibility**: Works seamlessly on Windows and macOS
 
 ## Navigating This Wiki
 
