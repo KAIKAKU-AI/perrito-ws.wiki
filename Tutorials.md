@@ -80,6 +80,27 @@ The settings page lets you tailor Perrito to your liking. From server defaults t
 #### About settings
 **This page includes system and version information that may be useful when debugging and developing Perrito**
 
+### 4. Advanced: Mastering keyboard shortcuts
+Looks like you're looking to elevate your Perrito abilities! Perrito's keybinds let you navigate through the software with ease. This tutorial will go through some default keybind workflows as well as how to change the default keybinds.
+
+#### Default keybind navigation example.
+The default keybinds are designed to make rapid navigation across pages as easy as possible. This example shows you how you can create a server, and navigate to a connected client using just your keyboard.
+
+1. <kbd>CTRL + 2</kbd> - Navigate **Create a WebSocket server**
+2. <kbd>TAB + ENTER</kbd> - Navigate to and press the **Create server** button
+3. <kbd>CTRL + 1</kbd> - Navigate to the **Dashboard**
+4. <kbd>TAB + ENTER + ARROW_DOWN</kbd> - Select the created server from the **Select server** dropdown
+5. <kbd>ALT + 1</kbd> - Navigate to the first client
+
+In just a few key strokes you have created a new server and navigated to a connected client on that server. Once you master these keybinds, you will be able to navigate Perrito with ease.
+
+#### Editing keybinds
+
+Navigating to the **Settings > Keyboard** (<kbd>CTRL + 3</kbd> then <kbd>ALT + 3</kbd> by default) will provide a full list of keybinds available with Perrito. By default, <kbd>CTRL</kbd> is used for the top navbar buttons, and <kbd>ALT</kbd> is used for the sidebar buttons. This page lets you customize the keybinds to your liking.
+
+Once you click edit, Perrito will listen out for the next keystroke(s) you press and set the keystroke(s) for the command in question.
+
+
 ## Feedback
 
 Your feedback is valuable to us! If you have suggestions for additional tutorials or improvements to current ones, please let us know by opening an issue on our GitHub repository. Your input helps us improve and expand our documentation to better meet your needs.
